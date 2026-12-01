@@ -1,0 +1,72 @@
+.block {
+    display: flex;
+    gap: 64px;
+    justify-content: center;
+}
+.fact {
+    display: flex;
+    padding: 24px 0px;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.icon{
+    width: 112px;
+    height: 112px;
+    border-radius: 32px;
+    border: 2px solid #FCD222;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.heading{
+    color: #182223;
+    text-align: center;
+    font: 600 20px Poppins;
+}
+.text{
+    color: #182223;
+    font: 400 14px Poppins;
+    text-align: center;
+    line-height: 170%;
+}
+@media(max-width: 890px){
+    .block{
+        flex-wrap: wrap;
+    }
+    .fact {
+        width: 100%;
+        width: calc(50% - 32px); /* 2 в ряд, с учетом gap */
+    }
+}
+@media(max-width: 510px){
+    .block{
+        gap: 32px;
+    }
+    .heading{
+        font-size: 16px;
+    }
+    .text{
+        font-size: 12px;
+    }
+    .icon{
+        width: 64px;
+        height: 64px;
+        border-radius: 16px;
+    }
+    .single{
+        width: 27px;
+        height: 27px;
+    }
+    .fact{
+        padding: 0;
+        gap: 16px;
+    }
+}

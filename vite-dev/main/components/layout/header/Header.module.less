@@ -1,0 +1,159 @@
+.header {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 64px;
+    z-index: 2;
+    position: fixed;
+    transition: all 0.5s ease;
+    background-color: transparent;
+}
+.header.scrolled { 
+    background-color: #ececec; 
+}
+.header.scrolled .linkText{
+    color:#182223;
+}
+.header.scrolled .linkText:hover{
+    color:#FF8166;
+}
+.header.scrolled .logo{
+    color: #182223;
+}
+.header.menuOpen {
+    background-color: #ececec !important;
+    margin: 0;
+}
+.header.menuOpen.content{
+    background-color: #ececec;
+}
+.header.menuOpen .logo {
+    color: #182223;
+  }
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1312px;
+}
+.left {
+    flex-shrink: 0;
+  }
+  
+  .right {
+    display: flex;
+    align-items: center;
+  }
+.logo{
+    padding: 0;
+    color: #fff;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 40px;
+    width: 100%;
+}
+.navigation{
+    display: flex;
+}
+.linkText{
+    color: #FFF;
+    font: 600 16px Poppins;
+}
+.linkText:hover{
+    color:#FF8166;
+    cursor: pointer;
+}
+.btn{
+    padding: 8px 24px;
+    border-radius: 50px;
+    border: 2px solid var(--Orange, #FF8166);
+}
+.btn:hover{
+    background-color: #FF8166;
+    .textBtn{
+        color: #182223;
+    }
+}
+.textBtn{
+    color: #FF8166;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 600;
+}
+.icons{
+    display: none;
+}
+
+.menuIcon { display: none; }
+
+@media(max-width: 890px){
+  
+    .nav {
+        display: none;
+    }
+    .menuIcon {
+        display: flex;
+        cursor: pointer;
+            color: white;
+            transition: color 0.3s;
+        
+            &.dark{
+                color: #182223;
+            }
+        }
+    
+    .header{
+        padding: 0 24px;
+    }
+    .logo{
+        padding: 8px 0;
+    }
+    .navigation.open {
+        transition:  0.5s ease;
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+        gap: 80px;
+        padding: 80px 24px 64px 24px;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #ececec;
+        z-index: 1;
+        .nav{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: start;
+            gap: 48px;
+            .linkText{
+                color: #182223;
+                font-size: 20px;
+            }
+            .linkText:hover{
+                color:#FF8166;
+            }
+            
+        }
+        .icons{
+            display: flex;
+            gap: 32px;
+            .icon{
+                color: #182223;
+            }
+            // .icon:hover{
+            //     color:#FF8166;
+            // }
+        }
+    }
+
+}

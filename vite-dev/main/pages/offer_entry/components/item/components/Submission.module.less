@@ -1,0 +1,245 @@
+.backdrop {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background: rgba(0, 0, 0, 0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+}
+
+.popup {
+	width: 900px;
+	position: relative;
+	border-radius: 32px;
+    background: var(--Gradient, linear-gradient(74deg, #FF8166 0%, #F84861 100%));
+    display: flex;
+    padding: 80px 64px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    font-family: Poppins;
+    overflow: hidden;
+}
+
+.close_button {
+	position: absolute;
+	right: 24px;
+    top: 24px;
+	background: none;
+	border: none;
+	cursor: pointer;
+}
+
+.close_button:hover{ .svg{ fill: white; } }
+
+.header {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+	margin-bottom: 20px;
+}
+
+.image {
+	width: 64px;
+    height: 64px;
+	border-radius: 16px;
+	object-fit: cover;
+    border-radius: 16px;
+    border: 1px solid #FFF;
+    box-shadow: 5px 5px 30px 0px rgba(24, 34, 35, 0.06);
+}
+
+.title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+	color: #FFF;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 130%;
+    p{
+        font-size: 32px;
+        line-height: 120%;
+    }
+}
+
+.cloudsLeft{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+.cloudsRight{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    align-self: stretch;
+}
+
+.button{
+    display: flex;
+    padding: 12px 24px;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    border-radius: 50px;
+    border: 2px solid #182223;
+    background: #182223;
+    color: #FF8166;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    &:active,
+    &:focus,
+    &:hover {
+        background-color: lighten(#FF8166, 5%) !important;
+        border-color: lighten(#FF8166, 5%) !important;
+        color: lighten(#182223, 5%) !important;
+        .svg3{ fill: #182223; }
+    }
+}
+
+.headerMessage{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.success{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    align-self: stretch;
+}
+
+.message{
+    display: flex;
+    padding: 24px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    align-self: stretch;
+    border-radius: 16px;
+    border: 1px solid #FFF;
+    background: rgba(255, 255, 255, 0.50);
+    color: #182223;
+    text-align: center;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+    .heading{ font-weight: 700; }
+}
+
+.wrapper {
+	width: 100%;
+}
+
+.inputCustom{
+    background: transparent;
+    width: 100%;
+    border: none; 
+    outline: none;
+    color: #182223; 
+    font: 400 16px Poppins;
+    padding: 0;
+    margin: 0;
+    &::placeholder{
+        color: #182223;
+        font: 400 16px Poppins;
+    }
+}
+
+.inputWrapperCustom {
+    padding: 8px 16px;
+    border-radius: 16px;
+    border: 1px solid #fff;
+    background: rgba(255, 255, 255, 0.3);
+    width: 100%;
+    &:active,
+    &:focus,
+    &:focus-within{
+        background-color: white !important;
+    }
+}
+
+.textareaWrapper {
+	padding: 5px 4px;
+	border-radius: 14px;
+	border: 1px solid #fff;
+	background: rgba(255, 255, 255, 0.3);
+	font: 400 15px 'Poppins', sans-serif;
+	width: 100%;
+    // &:focus-within {
+	// 	outline: none;
+	// 	border: 1px solid #fff;
+	// 	box-shadow: none;
+	// 	color: hsl(185, 19%, 12%);
+	// }
+    &:active,
+    &:focus,
+    &:focus-within{
+        background-color: white !important;
+    }
+}
+
+.textarea {
+	background: transparent;
+	width: 100%;
+	border: none;
+	outline: none;
+	resize: none;
+	color: #182223;
+	font: 400 15px 'Poppins', sans-serif;
+	&::placeholder{
+        color: #182223;
+        font: 400 16px Poppins;
+    }
+    &:active,
+    &:focus,
+    &:focus-within{
+        background-color: white;
+    }
+}
+
+@media(max-width: 945px){
+    .backdrop{ padding: 12px;}
+
+    .popup { 
+        padding: 60px 40px;
+        height: 90%;
+    }
+}
+
+@media(max-width: 700px){
+    .popup { 
+        height: 100%; 
+        gap: 16px;
+        justify-content: start; 
+    }
+
+    .backdrop{ padding: 5px;}
+
+    .inputWrapperCustom{ padding: 4px 8px; }
+
+    .form{ gap: 14px }
+
+    .title p{ font-size: 16px; }
+}

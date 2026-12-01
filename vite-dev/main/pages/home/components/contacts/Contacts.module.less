@@ -1,0 +1,223 @@
+.wrapper{
+    padding: 112px;
+    background: linear-gradient(74deg, #FF8166 0%, #F84861 100%);
+    position: relative;
+}
+.content{
+    max-width: 1216px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: flex-start;
+    gap: 64px;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 48px;
+    flex-shrink: 0;
+    
+}
+.heading{
+    color: #fff;
+    font: 600 32px Poppins;
+    line-height: 120%;
+}
+.blockInfo{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+}
+.btns{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+.flexBtn{
+    display: flex;
+    gap: 8px;
+    padding: 12px 24px;
+    background-color: transparent;
+    border: 1px solid #FCD222;
+    border-radius: 50px;
+    align-items: center;
+    .textBtn{
+        color: #fff;
+        font: 600 20px Poppins;
+    }
+}
+.locationBlock{
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.text{
+    color: #fff;
+    font: 400 18px Poppins;
+}
+.underline{
+    text-decoration: underline;
+}
+.block{
+    max-width: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+.decoration{
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+}
+.checkboxBlock{
+    display: flex;
+    padding-bottom: 16px;
+    align-items: center;
+    gap: 12px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.formBlock{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.block1{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-left: 16px;
+}
+.inputCustom{
+   background: transparent;
+   width: 100%;
+   border: none; 
+	outline: none;
+    color: #182223; 
+	font: 400 16px Poppins;
+    padding: 0;
+    margin: 0;
+   &::placeholder{
+    color: #182223;
+    font: 400 16px Poppins;
+   }
+}
+.inputWrapperCustom {
+    padding: 8px 16px;
+    border-radius: 16px;
+    border: 1px solid #fff;
+    background: rgba(255, 255, 255, 0.3);
+    width: 100%;
+}
+
+.textareaWrapper {
+	padding: 5px 4px;
+	border-radius: 14px;
+	border: 1px solid #fff;
+	background: rgba(255, 255, 255, 0.3);
+	font: 400 15px 'Poppins', sans-serif;
+	width: 100%;
+    &:focus-within {
+		outline: none;
+		border: 1px solid #fff; 
+		box-shadow: none;
+		color: #182223;
+	}
+}
+
+.textarea {
+	background: transparent;
+	width: 100%;
+	border: none;
+	outline: none;
+	resize: none;
+	color: #182223;
+	font: 400 15px 'Poppins', sans-serif;
+	&::placeholder{
+        color: #182223;
+        font: 400 16px Poppins;
+       }
+}
+
+.checkboxWrapper {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+    width: 18px;
+	height: 18px;
+    border: 1px solid #fff;
+    cursor: pointer;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.btnCustom {
+	display: inline-flex !important;
+	flex-direction: row !important;
+	align-items: center !important;
+	justify-content: center !important;
+	background: #fcd222 !important;
+	padding: 12px 24px !important;
+	border: 1px solid #fcd222 !important;
+	border-radius: 100px !important;
+    max-width: fit-content !important; 
+    z-index: 2;
+    &:hover{
+        background: transparent !important;
+        border: 1px solid #fcd222 !important;
+        .btnContent{
+            color: #fcd222;
+        }
+        .arrow{
+            color: #fcd222;
+        }
+    }
+
+}
+.btnContent {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font: 600 16px Sora;
+	color: #182223;
+    line-height: 150%;
+    .arrow{
+        color: #182223;
+    }
+}
+
+@media(max-width: 990px){
+    .wrapper{
+        padding: 64px 64px 112px 64px;
+    }
+    .content{
+        flex-wrap: wrap;
+    }
+    .block{
+        max-width: none;
+    }
+    .decoration{
+        width: 400px;
+        aspect-ratio: 400/159;
+        bottom: -38px;
+    }
+}
+@media(max-width: 890px){
+    .wrapper{
+        padding: 64px 24px 112px 24px;
+    }
+    .decoration{
+        width: 300px;
+        aspect-ratio: 300/109;
+        bottom: -56px;
+    }
+}
